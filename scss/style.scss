@@ -4,6 +4,12 @@
     box-sizing: border-box;
 }
 
+$primary-color: #0864b1;
+
+p {
+    color: #676767;
+}
+
 .logo{
     font-size: 1.5rem;
     font-weight: bold;
@@ -85,6 +91,12 @@
   z-index: 1005;
 }
 
+.section-title {
+  border-bottom: 5px solid #676767;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
 #hero {
   min-height: 100vh;
   display: flex;
@@ -142,7 +154,7 @@
     display: none;
     position: absolute;
     top: 100%;
-    background-color: #00569d;
+    background-color: $primary-color;
     list-style: none;
     padding: 10px 0;
     margin: 10px 0 0 0;
@@ -166,4 +178,10 @@
 
 .lang-list li.active {
     background-color: rgba(255, 255, 255, 0.2);
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: $primary-color;
 }
