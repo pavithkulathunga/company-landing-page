@@ -189,3 +189,31 @@ span {
     font-weight: bold;
     color: $primary-color;
 }
+
+.swiper {
+    width: 100%;
+    padding-bottom: 50px;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    height: auto;
+}
+
+.swiper-pagination {
+    margin-top: 30px;
+    position: relative;
+}
+
+.swiper-pagination-bullet {
+    width: 30px;
+    height: 6px;
+    border-radius: 0;
+    background: #b3cfe7;
+    opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+    background: #0066cc;
+}

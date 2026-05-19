@@ -50,3 +50,34 @@ document.querySelectorAll('.nav-item:not(.hamburger-item) .nav-link').forEach(li
         navItems.classList.remove('menu-open');
     });
 });
+
+
+
+
+const swiper = new Swiper('.swiper', {
+
+    loop: true,
+
+    spaceBetween: 30,
+
+    slidesPerView: 1,
+
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    },
+
+    breakpoints: {
+
+        768: {
+            slidesPerView: 2,
+        },
+
+        992: {
+            slidesPerView: 3,
+        }
+
+    }
+
+});
+
