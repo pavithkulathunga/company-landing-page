@@ -53,8 +53,8 @@ document.querySelectorAll('.nav-item:not(.hamburger-item) .nav-link').forEach(li
 
 
 
-
-const swiper = new Swiper('.swiper', {
+// News Carousel
+const swiper = new Swiper('#news .swiper', {
 
     loop: true,
 
@@ -63,7 +63,7 @@ const swiper = new Swiper('.swiper', {
     slidesPerView: 1,
 
     pagination: {
-        el: '.swiper-pagination',
+        el: '#news .swiper-pagination',
         clickable: true,
     },
 
@@ -77,6 +77,22 @@ const swiper = new Swiper('.swiper', {
             slidesPerView: 3,
         }
 
+    }
+
+});
+
+
+
+// Testimonial Carousel
+const testimonialSwiper = new Swiper(".testimonialSwiper", {
+
+    loop: true,
+
+    slidesPerView: 1,
+
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
     }
 
 });
